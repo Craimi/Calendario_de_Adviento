@@ -463,6 +463,12 @@ h1 {
 
 .lugar-opcion[aria-disabled="true"] { cursor: default; }
 
+/* Celular en vertical: las 3 opciones una debajo de otra (en vez de 2 + 1) */
+@media (max-width: 479px) {
+  .lugar-opciones { grid-template-columns: 1fr; gap: 0.4rem; }
+  .lugar-opcion { padding: 0.5rem 0.5rem; }
+}
+
 .lugar-opcion.fallada {
   background: #fdeceb;
   border-color: #e9a29b;
