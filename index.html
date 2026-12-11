@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario de Adviento 🐧</title>
+  <!-- Fuente de emojis de respaldo: solo se descarga si el equipo no trae algún emoji (p. ej. Windows 10 con 🥹 o 🫶) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <header class="encabezado">
+      <div class="badge-pinguino" aria-hidden="true">🐧 ❄️ 🐧</div>
+      <h1>Calendario de Adviento</h1>
+      <p class="subtitulo">Elige la casilla que más te llame la atención</p>
+    </header>
+    <section class="barra-estado" aria-label="Estado del calendario">
+      <div class="estado-conexion" id="estado-conexion" hidden></div>
+      <div class="cupo-info" id="cupo-info">Cargando tu calendario...</div>
+    </section>
+    <section class="tablero-30" id="tablero-30" aria-label="Casillas del calendario"></section>
+    <button type="button" class="casilla-especial" id="casilla-especial" data-casilla="31" data-tipo="especial">
+      <span class="icono-especial" aria-hidden="true">🐧✨</span>
+      <span>Sorpresa Especial</span>
+    </button>
+  </main>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal-escena">
+      <div class="modal-sobre-azul" aria-hidden="true"></div>
+      <div class="modal-carta-blanca" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+        <div class="modal-insignia" id="modal-insignia" aria-hidden="true">🐧</div>
+        <h2 class="modal-titulo" id="modal-titulo">Regalo</h2>
+        <div class="modal-cuerpo" id="modal-cuerpo"></div>
+        <button type="button" class="modal-boton-ok" id="modal-aceptar">Cerrar</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+  <!-- Solo para probar contenido en local (ver pruebas.js). Déjalo comentado al publicar. -->
+  <!-- <script src="pruebas.js"></script> -->
+</body>
+</html>
